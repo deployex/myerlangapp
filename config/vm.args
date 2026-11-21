@@ -1,6 +1,7 @@
--sname myerlangapp
+-sname ${RELEASE_NODE}
 
--setcookie myerlangapp_cookie
+-setcookie ${RELEASE_COOKIE}
+${RELEASE_SSL_OPTIONS}
 
 +K true
 +A30
