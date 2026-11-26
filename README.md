@@ -30,3 +30,4 @@ Then open <http://127.0.0.1:8080/>.
  * `0.2.3` - Default PORT is now configurable by env VAR and fixed config file.
  * `0.2.4` - Adding `code_change/3`
  * `0.2.5` - Bump `rebar3_jellyfish_plugin` to `0.1.6` and add `+Q 65536` to `vm.args`, as recommended in the DeployEx local-erlang guide. This is the new full-deployment baseline.
+ * `0.2.6` - `code_change/3` now prints the kept counter value, to make the hot upgrade from `0.2.5` visibly prove state survives it.

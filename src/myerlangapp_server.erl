@@ -54,6 +54,9 @@ handle_call(reset, _From, State) ->
 handle_cast(_Msg, State) ->
     {noreply, State}.
 
-code_change(_OldVsn, State, _Extra) ->
-    io:format("( ͡° ͜ʖ ͡°)_/¯ myerlangapp just hot-upgraded itself, counter kept intact~n"),
+code_change(_OldVsn, #state{count = Count} = State, _Extra) ->
+    io:format(
+        "( ͡° ͜ʖ ͡°)_/¯ myerlangapp just hot-upgraded itself, counter kept intact at ~p~n",
+        [Count]
+    ),
     {ok, State}.
